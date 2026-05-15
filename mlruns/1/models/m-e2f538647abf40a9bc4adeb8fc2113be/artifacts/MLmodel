@@ -1,0 +1,23 @@
+artifact_path: /Users/macbro/Progetti SW/LLM-lab/mlruns/1/models/m-e2f538647abf40a9bc4adeb8fc2113be/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.12.13
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.11.0
+mlflow_version: 3.12.0
+model_id: m-e2f538647abf40a9bc4adeb8fc2113be
+model_size_bytes: 16965991
+model_uuid: m-e2f538647abf40a9bc4adeb8fc2113be
+prompts: null
+run_id: 7ea8c952ca1e4033bb1676799d2917ad
+utc_time_created: '2026-05-14 13:05:14.479369'
